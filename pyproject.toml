@@ -1,0 +1,33 @@
+[build-system]
+
+[project]
+name = "globedisplay"
+version = "0.1.0"
+description = "Visualization workflow to create map images for the globe display in Briger Hall"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+authors = [{ name = "Your Name", email = "you@example.com" }]
+
+
+[tool.uv]
+package = false
+
+# Note: PyGMT requires GMT to be installed on the system (e.g., via apt, brew, or conda)
+[dependency-groups]
+all = [
+  "pygmt>=0.17.0",
+  "numpy>=1.22",
+  "pandas>=1.5",
+  "xarray>=2023.1.0",
+  "netCDF4>=1.6",
+  "snakemake>=7.0"
+]
+
+[project.urls]
+Homepage = "github.com/lsawade/globedisplay"
+Documentation = "https://www.pygmt.org/latest/"
+Repository = "https://github.com/GenericUser/globedisplay"
+
+[tool.hatch.metadata]
+allow-direct-references = true

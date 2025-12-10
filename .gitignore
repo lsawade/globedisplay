@@ -1,0 +1,15 @@
+specfem3d_globe
+dependencies
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.snakemake
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.pdf
+*.so
+*.dylib
+results

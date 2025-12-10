@@ -1,0 +1,6 @@
+name: gmt
+channels:
+  - defaults
+dependencies:
+  - gmt
+prefix: /home/lsawade/.conda/envs/gmt
