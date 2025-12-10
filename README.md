@@ -1,4 +1,5 @@
-# SPECFEM3D_GLOBEDISPLAY
+# [WORK IN PROGRESS] SPECFEM3D_GLOBEDISPLAY
+
 
 This README assumes you are compiling specfem3d_globe with cuda support for the
 della cluster.
